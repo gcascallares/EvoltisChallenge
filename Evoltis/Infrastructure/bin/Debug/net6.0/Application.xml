@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Application</name>
+    </assembly>
+    <members>
+        <member name="P:Application.Commands.Users.AddUser.AddUserCommand.Name">
+            <summary>
+            Full name of the user.
+            </summary>
+        </member>
+        <member name="P:Application.Commands.Users.AddUser.AddUserCommand.Email">
+            <summary>
+            Email address of the user.
+            </summary>
+        </member>
+        <member name="P:Application.Commands.Users.DeleteUser.DeleteUserCommand.Id">
+            <summary>
+            Id of the user to delete.
+            </summary>
+        </member>
+        <member name="P:Application.Commands.Users.UpdateUser.UpdateUserCommand.Id">
+            <summary>
+            Id of the user to update.
+            </summary>
+        </member>
+        <member name="P:Application.Commands.Users.UpdateUser.UpdateUserCommand.Name">
+            <summary>
+            Full name of the user.
+            </summary>
+        </member>
+        <member name="P:Application.Commands.Users.UpdateUser.UpdateUserCommand.Email">
+            <summary>
+            Email address of the user.
+            </summary>
+        </member>
+        <member name="P:Application.DTOs.AddressDto.Street">
+            <summary>
+            Street name of the user's address.
+            </summary>
+        </member>
+        <member name="P:Application.DTOs.AddressDto.Number">
+             <summary>
+            House number of the user's address.
+             </summary>
+        </member>
+        <member name="P:Application.DTOs.AddressDto.City">
+            <summary>
+            City of the user's address.
+            </summary>
+        </member>
+        <member name="P:Application.DTOs.AddressDto.State">
+            <summary>
+            State or province of the user's address.
+            </summary>
+        </member>
+        <member name="P:Application.Queries.Users.GetUserByConditions.GetUserByConditionsQuery.Name">
+            <summary>
+            Name of the user to filter by.
+            </summary>
+        </member>
+        <member name="P:Application.Queries.Users.GetUserByConditions.GetUserByConditionsQuery.State">
+            <summary>
+            State of the user to filter by.
+            </summary>
+        </member>
+        <member name="P:Application.Queries.Users.GetUserByConditions.GetUserByConditionsQuery.City">
+            <summary>
+            City of the user to filter by.
+            </summary>
+        </member>
+    </members>
+</doc>
